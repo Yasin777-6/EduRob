@@ -1,0 +1,3 @@
+local RoomOverrideConfig = {}
+
+return RoomOverrideConfig
